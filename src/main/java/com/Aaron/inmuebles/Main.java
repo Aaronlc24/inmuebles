@@ -1,17 +1,36 @@
 package com.Aaron.inmuebles;
 
-//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
+/*
+ * autor: Aaròn Lòpez
+ * fecha: 25/10/2025 version: 1.0
+ * descripcion: Clase principal para probar las clases de inmuebles y mostrar sus datos.
+ * */
 public class Main {
-    static void main() {
-        //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
-        // to see how IntelliJ IDEA suggests fixing it.
-        IO.println(String.format("Hello and welcome!"));
+    public static void main(String[] args) {
+        CasaRural rural = new CasaRural(1, 120, "Vía al norte", 3, 2, 2, 50, 1200);
+        rural.mostrarDatos();
 
-        for (int i = 1; i <= 5; i++) {
-            //TIP Press <shortcut actionId="Debug"/> to start debugging your code. We have set one <icon src="AllIcons.Debugger.Db_set_breakpoint"/> breakpoint
-            // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
-            IO.println("i = " + i);
-        }
+        CasaConjuntoCerrado conjunto = new CasaConjuntoCerrado(2, 100, "Av. Siempre Viva 123", 3, 2, 2, 200, true);
+        conjunto.mostrarDatos();
+
+        CasaIndependiente independiente = new CasaIndependiente(3, 90, "Calle 45 #67", 2, 2, 1);
+        independiente.mostrarDatos();
+
+        Apartaestudio estudio = new Apartaestudio(4, 40, "Centro Ciudad", 150);
+        estudio.mostrarDatos();
+
+        DepartamentoFamiliar depto = new DepartamentoFamiliar(5, 85, "Av. Simon bolivar", 3, 2, 250);
+        depto.mostrarDatos();
+
+        LocalComercial local = new LocalComercial(6, 60, "Catacocha", "Calle", "El coral");
+        local.mostrarDatos();
+
+        Oficina oficina = new Oficina(7, 70, "Edificio Central", "Interno", true);
+        oficina.mostrarDatos();
     }
 }
+
+
+
+
+
